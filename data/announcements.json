@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "a_ei8nrex9mhgasn9l",
+      "source": "PokemonCenter",
+      "title": "【Osaka】Pokémon Scarlet & Violet – Booster Restock",
+      "url": "https://www.pokemoncenter-online.com/",
+      "region": "Osaka",
+      "card_types": [
+        "Pokémon"
+      ],
+      "status": "in_stock",
+      "starts_at": null,
+      "created_at": "2025-11-01T14:29:00.659Z",
+      "updated_at": "2025-11-01T14:29:00.659Z"
+    },
+    {
+      "id": "a_oqh138yamhgasn9l",
+      "source": "PokemonCenter",
+      "title": "【Tokyo】Special Lottery for Limited Box",
+      "url": "https://www.pokemoncenter-online.com/",
+      "region": "Tokyo",
+      "card_types": [
+        "Pokémon"
+      ],
+      "status": "opening_soon",
+      "starts_at": "2025-11-01T15:29:00.659Z",
+      "created_at": "2025-11-01T14:29:00.659Z",
+      "updated_at": "2025-11-01T14:29:00.659Z"
+    },
+    {
+      "id": "a_3itbby6nmhgasn9l",
+      "source": "Yodobashi",
+      "title": "Yodobashi Umeda – Pokémon Booster available",
+      "url": "https://www.yodobashi.com/",
+      "region": "Osaka",
+      "card_types": [
+        "Pokémon"
+      ],
+      "status": "in_stock",
+      "starts_at": null,
+      "created_at": "2025-11-01T14:29:00.659Z",
+      "updated_at": "2025-11-01T14:29:00.659Z"
+    },
+    {
+      "id": "a_gc8kzw5emhgasn9l",
+      "source": "GEO",
+      "title": "GEO Shinsaibashi – One Piece Box this weekend",
+      "url": "https://geo-online.co.jp/",
+      "region": "Osaka",
+      "card_types": [
+        "One Piece"
+      ],
+      "status": "opening_soon",
+      "starts_at": "2025-11-01T16:29:00.659Z",
+      "created_at": "2025-11-01T14:29:00.659Z",
+      "updated_at": "2025-11-01T14:29:00.659Z"
+    }
+  ]
+}

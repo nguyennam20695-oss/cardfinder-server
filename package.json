@@ -1,0 +1,20 @@
+{
+  "name": "cardfinder-unified-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "cardfinder_unified_server.js",
+  "scripts": {
+    "start": "node cardfinder_unified_server.js",
+    "dev": "NODE_ENV=development node cardfinder_unified_server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "morgan": "^1.10.1",
+    "node-cron": "^3.0.3"
+  }
+}
